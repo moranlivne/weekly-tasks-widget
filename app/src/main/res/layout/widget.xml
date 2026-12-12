@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/glass_bg" android:padding="16dp"
+    android:layoutDirection="rtl">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+        <LinearLayout android:id="@+id/head" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="המשימות של השבוע" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" />
+                <TextView android:id="@+id/sub" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="#CCFFFFFF" android:textSize="13sp" />
+            </LinearLayout>
+            <TextView android:id="@+id/pct" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginEnd="10dp" android:text="0%" android:textColor="#FFFFFF" android:textSize="28sp" android:textStyle="bold" />
+            <ImageView android:id="@+id/add" android:layout_width="40dp" android:layout_height="40dp"
+                android:background="@drawable/glass_btn" android:padding="10dp" android:src="@drawable/ic_add"
+                android:contentDescription="פתיחה" />
+        </LinearLayout>
+        <ProgressBar android:id="@+id/bar" style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent" android:layout_height="6dp" android:layout_marginTop="10dp"
+            android:max="100" android:progress="0" android:progressDrawable="@drawable/progress" />
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="4dp">
+            <ListView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="match_parent"
+                android:divider="@null" android:dividerHeight="0dp" android:scrollbars="none" />
+            <TextView android:id="@+id/empty" android:layout_width="match_parent" android:layout_height="match_parent"
+                android:gravity="center" android:text="לחיצה כאן כדי להדביק את ההודעה של השבוע"
+                android:textColor="#CCFFFFFF" android:textSize="15sp" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>
