@@ -25,8 +25,8 @@ public class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle b) {
         super.onCreate(b);
-        getWindow().setStatusBarColor(0xFF0B0A14);
-        getWindow().setNavigationBarColor(0xFF0B0A14);
+        getWindow().setStatusBarColor(0xFF03102B);
+        getWindow().setNavigationBarColor(0xFF03102B);
         getWindow().getDecorView().setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
         setContentView(R.layout.activity_main);
         msg = findViewById(R.id.msg);
